@@ -1,6 +1,15 @@
 # Flask App
 
-## Setup
+## Setup Infrastructure (Terraform)
+
+```bash
+cd terraform
+terraform init
+terraform plan
+terraform apply
+```
+
+## Setup App
 
 Create and activate a virtual environment:
 

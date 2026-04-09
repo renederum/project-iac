@@ -1,0 +1,1 @@
+ruta_private_key = "/Download/ParaAnsible.pem"
