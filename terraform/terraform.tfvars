@@ -1,1 +1,1 @@
-ruta_private_key = "/Download/ParaAnsible.pem"
+ruta_private_key = "~/Downloads/ParaAnsible.pem"
